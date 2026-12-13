@@ -1,0 +1,931 @@
+{
+ "401910100": {
+  "game": "DET @ IND",
+  "made_at": "2026-12-13T22:06:59+00:00",
+  "grade": "LEAN",
+  "market": "total",
+  "side": "over",
+  "line": 215.5,
+  "price": -115.0,
+  "label": "Over 215.5",
+  "prob": 0.5,
+  "ev": -0.0652173913043479,
+  "props": [
+   {
+    "player_id": "4395702",
+    "player": "Isaiah Joe",
+    "market": "pts",
+    "side": "less",
+    "line": 17.5,
+    "price": -114.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "4395702",
+    "player": "Isaiah Joe",
+    "market": "reb",
+    "side": "less",
+    "line": 3.5,
+    "price": -105.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4395702",
+    "player": "Isaiah Joe",
+    "market": "ast",
+    "side": "less",
+    "line": 2.5,
+    "price": 122.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4395702",
+    "player": "Isaiah Joe",
+    "market": "fg3m",
+    "side": "less",
+    "line": 3.5,
+    "price": -115.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4395702",
+    "player": "Isaiah Joe",
+    "market": "pra",
+    "side": "less",
+    "line": 24.5,
+    "price": -116.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4395702",
+    "player": "Isaiah Joe",
+    "market": "pr",
+    "side": "less",
+    "line": 21.5,
+    "price": -118.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4395702",
+    "player": "Isaiah Joe",
+    "market": "pa",
+    "side": "less",
+    "line": 20.5,
+    "price": -112.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4395702",
+    "player": "Isaiah Joe",
+    "market": "ra",
+    "side": "less",
+    "line": 6.5,
+    "price": -105.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "4397882",
+    "player": "Tolu Smith",
+    "market": "pts",
+    "side": "less",
+    "line": 7.5,
+    "price": -112.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "4397882",
+    "player": "Tolu Smith",
+    "market": "reb",
+    "side": "less",
+    "line": 6.5,
+    "price": -137.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4397882",
+    "player": "Tolu Smith",
+    "market": "pr",
+    "side": "less",
+    "line": 13.5,
+    "price": -103.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4395712",
+    "player": "Andrew Nembhard",
+    "market": "reb",
+    "side": "less",
+    "line": 2.5,
+    "price": 105.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4396909",
+    "player": "Aaron Nesmith",
+    "market": "reb",
+    "side": "less",
+    "line": 4.5,
+    "price": -146.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4396909",
+    "player": "Aaron Nesmith",
+    "market": "fg3m",
+    "side": "less",
+    "line": 1.5,
+    "price": 122.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4396909",
+    "player": "Aaron Nesmith",
+    "market": "pr",
+    "side": "less",
+    "line": 16.5,
+    "price": -112.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4396909",
+    "player": "Aaron Nesmith",
+    "market": "ra",
+    "side": "less",
+    "line": 6.5,
+    "price": -118.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4017837",
+    "player": "Ivica Zubac",
+    "market": "pts",
+    "side": "less",
+    "line": 11.5,
+    "price": -106.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4017837",
+    "player": "Ivica Zubac",
+    "market": "reb",
+    "side": "less",
+    "line": 10.5,
+    "price": 102.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4017837",
+    "player": "Ivica Zubac",
+    "market": "ast",
+    "side": "less",
+    "line": 2.5,
+    "price": -176.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4017837",
+    "player": "Ivica Zubac",
+    "market": "pra",
+    "side": "less",
+    "line": 25.5,
+    "price": -127.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4017837",
+    "player": "Ivica Zubac",
+    "market": "pr",
+    "side": "less",
+    "line": 22.5,
+    "price": -108.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4017837",
+    "player": "Ivica Zubac",
+    "market": "pa",
+    "side": "less",
+    "line": 13.5,
+    "price": -105.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4017837",
+    "player": "Ivica Zubac",
+    "market": "ra",
+    "side": "less",
+    "line": 13.5,
+    "price": -128.0,
+    "grade": "LEAN"
+   }
+  ]
+ },
+ "401910101": {
+  "game": "HOU @ CHI",
+  "made_at": "2026-12-13T22:06:59+00:00",
+  "grade": "LEAN",
+  "market": "total",
+  "side": "over",
+  "line": 227.5,
+  "price": -107.0,
+  "label": "Over 227.5",
+  "prob": 0.5,
+  "ev": -0.032710280373831724,
+  "props": [
+   {
+    "player_id": "4871144",
+    "player": "Alperen Sengun",
+    "market": "pts",
+    "side": "less",
+    "line": 21.5,
+    "price": -119.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4871144",
+    "player": "Alperen Sengun",
+    "market": "ast",
+    "side": "less",
+    "line": 6.5,
+    "price": -108.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4871144",
+    "player": "Alperen Sengun",
+    "market": "pra",
+    "side": "less",
+    "line": 37.5,
+    "price": -111.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4871144",
+    "player": "Alperen Sengun",
+    "market": "pr",
+    "side": "less",
+    "line": 30.5,
+    "price": -112.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4871144",
+    "player": "Alperen Sengun",
+    "market": "pa",
+    "side": "less",
+    "line": 28.5,
+    "price": -122.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4871144",
+    "player": "Alperen Sengun",
+    "market": "ra",
+    "side": "less",
+    "line": 16.5,
+    "price": -133.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4684740",
+    "player": "Amen Thompson",
+    "market": "pts",
+    "side": "less",
+    "line": 17.5,
+    "price": -126.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4684740",
+    "player": "Amen Thompson",
+    "market": "reb",
+    "side": "less",
+    "line": 6.5,
+    "price": 104.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4684740",
+    "player": "Amen Thompson",
+    "market": "pra",
+    "side": "less",
+    "line": 27.5,
+    "price": -118.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4684740",
+    "player": "Amen Thompson",
+    "market": "pr",
+    "side": "less",
+    "line": 24.5,
+    "price": -123.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4684740",
+    "player": "Amen Thompson",
+    "market": "ra",
+    "side": "less",
+    "line": 10.5,
+    "price": -138.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2991230",
+    "player": "Fred VanVleet",
+    "market": "ast",
+    "side": "less",
+    "line": 5.5,
+    "price": -133.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2991230",
+    "player": "Fred VanVleet",
+    "market": "ra",
+    "side": "less",
+    "line": 7.5,
+    "price": 105.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2990984",
+    "player": "Buddy Hield",
+    "market": "pts",
+    "side": "less",
+    "line": 12.5,
+    "price": -126.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2990984",
+    "player": "Buddy Hield",
+    "market": "reb",
+    "side": "less",
+    "line": 3.5,
+    "price": -140.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2990984",
+    "player": "Buddy Hield",
+    "market": "fg3m",
+    "side": "less",
+    "line": 2.5,
+    "price": -101.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2990984",
+    "player": "Buddy Hield",
+    "market": "pra",
+    "side": "less",
+    "line": 17.5,
+    "price": -113.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2990984",
+    "player": "Buddy Hield",
+    "market": "pr",
+    "side": "less",
+    "line": 15.5,
+    "price": -114.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2990984",
+    "player": "Buddy Hield",
+    "market": "pa",
+    "side": "less",
+    "line": 14.5,
+    "price": -128.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "2990984",
+    "player": "Buddy Hield",
+    "market": "ra",
+    "side": "less",
+    "line": 5.5,
+    "price": -128.0,
+    "grade": "LEAN"
+   }
+  ]
+ },
+ "401910102": {
+  "game": "LAC @ SA",
+  "made_at": "2026-12-13T22:06:59+00:00",
+  "grade": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "line": -6.5,
+  "price": -104.0,
+  "label": "SA -6.5",
+  "prob": 0.5,
+  "ev": -0.019230769230769162,
+  "props": [
+   {
+    "player_id": "3448",
+    "player": "Brook Lopez",
+    "market": "pts",
+    "side": "more",
+    "line": 9.5,
+    "price": -116.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "3448",
+    "player": "Brook Lopez",
+    "market": "pr",
+    "side": "more",
+    "line": 14.5,
+    "price": -118.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5254165",
+    "player": "Keaton Wagler",
+    "market": "pts",
+    "side": "more",
+    "line": 8.5,
+    "price": -102.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5254165",
+    "player": "Keaton Wagler",
+    "market": "fg3m",
+    "side": "more",
+    "line": 0.5,
+    "price": -199.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5254165",
+    "player": "Keaton Wagler",
+    "market": "pra",
+    "side": "more",
+    "line": 13.5,
+    "price": -112.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5254165",
+    "player": "Keaton Wagler",
+    "market": "pr",
+    "side": "more",
+    "line": 11.5,
+    "price": -105.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5254165",
+    "player": "Keaton Wagler",
+    "market": "pa",
+    "side": "more",
+    "line": 10.5,
+    "price": -112.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4065778",
+    "player": "Max Strus",
+    "market": "pts",
+    "side": "less",
+    "line": 7.5,
+    "price": -120.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "4065778",
+    "player": "Max Strus",
+    "market": "reb",
+    "side": "less",
+    "line": 3.5,
+    "price": 112.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "4065778",
+    "player": "Max Strus",
+    "market": "ast",
+    "side": "less",
+    "line": 2.5,
+    "price": -151.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4065778",
+    "player": "Max Strus",
+    "market": "fg3m",
+    "side": "less",
+    "line": 1.5,
+    "price": 101.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4065778",
+    "player": "Max Strus",
+    "market": "pra",
+    "side": "less",
+    "line": 13.5,
+    "price": -108.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4065778",
+    "player": "Max Strus",
+    "market": "pr",
+    "side": "less",
+    "line": 11.5,
+    "price": -122.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4065778",
+    "player": "Max Strus",
+    "market": "pa",
+    "side": "less",
+    "line": 9.5,
+    "price": -110.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4065778",
+    "player": "Max Strus",
+    "market": "ra",
+    "side": "less",
+    "line": 6.5,
+    "price": -127.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "4395630",
+    "player": "Devin Vassell",
+    "market": "stl",
+    "side": "more",
+    "line": 1.5,
+    "price": 161.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "4845367",
+    "player": "Stephon Castle",
+    "market": "pts",
+    "side": "less",
+    "line": 22.5,
+    "price": -110.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4845367",
+    "player": "Stephon Castle",
+    "market": "ast",
+    "side": "less",
+    "line": 7.5,
+    "price": 108.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4845367",
+    "player": "Stephon Castle",
+    "market": "pra",
+    "side": "less",
+    "line": 37.5,
+    "price": -120.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4845367",
+    "player": "Stephon Castle",
+    "market": "pr",
+    "side": "less",
+    "line": 29.5,
+    "price": -123.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4845367",
+    "player": "Stephon Castle",
+    "market": "pa",
+    "side": "less",
+    "line": 30.5,
+    "price": -111.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4845367",
+    "player": "Stephon Castle",
+    "market": "ra",
+    "side": "less",
+    "line": 14.5,
+    "price": -122.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "3064560",
+    "player": "Luke Kornet",
+    "market": "pts",
+    "side": "less",
+    "line": 7.5,
+    "price": -108.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "3064560",
+    "player": "Luke Kornet",
+    "market": "reb",
+    "side": "less",
+    "line": 6.5,
+    "price": -113.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "3064560",
+    "player": "Luke Kornet",
+    "market": "ast",
+    "side": "less",
+    "line": 1.5,
+    "price": 104.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "3064560",
+    "player": "Luke Kornet",
+    "market": "blk",
+    "side": "less",
+    "line": 0.5,
+    "price": 147.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "3064560",
+    "player": "Luke Kornet",
+    "market": "pra",
+    "side": "less",
+    "line": 16.5,
+    "price": -125.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "3064560",
+    "player": "Luke Kornet",
+    "market": "pr",
+    "side": "less",
+    "line": 14.5,
+    "price": -124.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "3064560",
+    "player": "Luke Kornet",
+    "market": "pa",
+    "side": "less",
+    "line": 9.5,
+    "price": -120.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "3064560",
+    "player": "Luke Kornet",
+    "market": "ra",
+    "side": "less",
+    "line": 8.5,
+    "price": -121.0,
+    "grade": "BET"
+   }
+  ]
+ },
+ "401910103": {
+  "game": "NO @ SAC",
+  "made_at": "2026-12-13T22:06:59+00:00",
+  "grade": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "line": 4.5,
+  "price": -106.0,
+  "label": "SAC +4.5",
+  "prob": 0.5,
+  "ev": -0.028301886792452824,
+  "props": [
+   {
+    "player_id": "4397136",
+    "player": "Saddiq Bey",
+    "market": "pts",
+    "side": "more",
+    "line": 12.5,
+    "price": -107.0,
+    "grade": "BET"
+   },
+   {
+    "player_id": "4397136",
+    "player": "Saddiq Bey",
+    "market": "reb",
+    "side": "more",
+    "line": 3.5,
+    "price": -154.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4397136",
+    "player": "Saddiq Bey",
+    "market": "fg3m",
+    "side": "more",
+    "line": 1.5,
+    "price": -152.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4397136",
+    "player": "Saddiq Bey",
+    "market": "pr",
+    "side": "more",
+    "line": 16.5,
+    "price": -112.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5144091",
+    "player": "Jeremiah Fears",
+    "market": "pts",
+    "side": "more",
+    "line": 14.5,
+    "price": -119.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5144091",
+    "player": "Jeremiah Fears",
+    "market": "ast",
+    "side": "more",
+    "line": 4.5,
+    "price": -160.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5144091",
+    "player": "Jeremiah Fears",
+    "market": "fg3m",
+    "side": "more",
+    "line": 1.5,
+    "price": 133.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5144091",
+    "player": "Jeremiah Fears",
+    "market": "pra",
+    "side": "more",
+    "line": 24.5,
+    "price": -106.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5144091",
+    "player": "Jeremiah Fears",
+    "market": "pr",
+    "side": "more",
+    "line": 18.5,
+    "price": -126.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5144091",
+    "player": "Jeremiah Fears",
+    "market": "pa",
+    "side": "more",
+    "line": 19.5,
+    "price": -125.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5144091",
+    "player": "Jeremiah Fears",
+    "market": "ra",
+    "side": "more",
+    "line": 9.5,
+    "price": 105.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4277813",
+    "player": "Herbert Jones",
+    "market": "pts",
+    "side": "more",
+    "line": 5.5,
+    "price": -130.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4277813",
+    "player": "Herbert Jones",
+    "market": "reb",
+    "side": "more",
+    "line": 2.5,
+    "price": -117.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4277813",
+    "player": "Herbert Jones",
+    "market": "fg3m",
+    "side": "more",
+    "line": 0.5,
+    "price": -208.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4277813",
+    "player": "Herbert Jones",
+    "market": "pra",
+    "side": "more",
+    "line": 10.5,
+    "price": -123.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4277813",
+    "player": "Herbert Jones",
+    "market": "pr",
+    "side": "more",
+    "line": 8.5,
+    "price": -118.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4277813",
+    "player": "Herbert Jones",
+    "market": "pa",
+    "side": "more",
+    "line": 7.5,
+    "price": -133.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4277813",
+    "player": "Herbert Jones",
+    "market": "ra",
+    "side": "more",
+    "line": 4.5,
+    "price": -115.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4869780",
+    "player": "Derik Queen",
+    "market": "pts",
+    "side": "more",
+    "line": 9.5,
+    "price": -129.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4869780",
+    "player": "Derik Queen",
+    "market": "reb",
+    "side": "more",
+    "line": 5.5,
+    "price": -140.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4869780",
+    "player": "Derik Queen",
+    "market": "pr",
+    "side": "more",
+    "line": 16.5,
+    "price": -104.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "5061589",
+    "player": "Yves Missi",
+    "market": "reb",
+    "side": "more",
+    "line": 5.5,
+    "price": -137.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "3155942",
+    "player": "Domantas Sabonis",
+    "market": "reb",
+    "side": "more",
+    "line": 12.5,
+    "price": -102.0,
+    "grade": "LEAN"
+   },
+   {
+    "player_id": "4065732",
+    "player": "De'Andre Hunter",
+    "market": "pts",
+    "side": "less",
+    "line": 15.5,
+    "price": -115.0,
+    "grade": "LEAN"
+   }
+  ]
+ }
+}
